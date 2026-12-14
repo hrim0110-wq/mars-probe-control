@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honest Technologies — since 2011</title>
+<meta name="description" content="Honest Technologies has written professional, high-yield code since 2011. A real company, created in 2011. Done by Heet.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c8532a'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='%230b0e12' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0e12;--ink:#f1e7d6;--mu:#948a7e;--ru:#c8532a;--am:#e8b36a;--ok:#6fe3a0;--ln:rgba(241,231,214,.14);--se:'Fraunces',Georgia,serif;--mo:'JetBrains Mono',ui-monospace,Menlo,monospace;--sa:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.7 var(--sa);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+.rib{background:var(--am);color:#1a1008;font:600 13px/1.35 var(--sa);text-align:center;padding:9px 14px}
+nav{position:sticky;top:0;z-index:30;background:rgba(11,14,18,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.lg{display:flex;gap:10px;align-items:center;font:500 19px var(--se)}
+.nv{display:flex;gap:22px;font:500 14px var(--sa);color:var(--mu)}
+.nv a{padding:6px 0;border-bottom:1px solid transparent}.nv a.on,.nv a:hover{color:var(--ink);border-color:var(--am)}
+.pg{display:none}.pg.on{display:block;animation:fi .8s ease both}
+@keyframes fi{from{opacity:0}}
+.hero{position:relative;overflow:hidden;padding:clamp(70px,12vw,150px) 0 clamp(220px,32vw,360px);background:radial-gradient(circle at 74% 79%,#e4f0fb 0,#7aa6cf 3%,rgba(88,130,176,.5) 9%,transparent 40%),linear-gradient(#090c10 0,#16212c 42%,#5f554f 80%,#b4764a 100%)}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:36%;background:linear-gradient(#7d3519,#26100a);clip-path:polygon(0 40%,13% 24%,30% 42%,48% 18%,65% 38%,83% 12%,100% 32%,100% 100%,0 100%)}
+.hero .w{position:relative;z-index:1}
+h1{font:300 clamp(48px,9.5vw,118px)/.95 var(--se);letter-spacing:-.035em;max-width:9.5ch}
+.lede{font-size:clamp(17px,2.2vw,21px);color:#d6cabb;max-width:520px;margin-top:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.b1,.b2{padding:14px 26px;border-radius:999px;font:600 15px var(--sa);transition:.25s}
+.b1{background:var(--ink);color:#150b07}.b1:hover{background:var(--am)}
+.b2{border:1px solid rgba(241,231,214,.5)}.b2:hover{background:rgba(241,231,214,.12)}
+.sec{padding:clamp(60px,9vw,110px) 0 30px}
+h2{font:300 clamp(30px,4.6vw,52px)/1.08 var(--se);letter-spacing:-.025em;max-width:17ch;margin-bottom:44px}
+.pr{display:grid;gap:8px 40px;padding:28px 0;border-top:1px solid var(--ln)}
+@media(min-width:760px){.pr{grid-template-columns:1fr 1.2fr}}
+.pr h3{font:400 clamp(22px,3vw,30px)/1.2 var(--se)}
+.pr p{color:var(--mu);max-width:520px}
+.sig{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end;border-top:1px solid var(--ln);padding:50px 0}
+.sig q{font:300 clamp(26px,4vw,46px)/1.15 var(--se);max-width:18ch;quotes:none}
+.sig p{color:var(--mu);font-size:15px;text-align:right}
+.dis{border:1px dashed rgba(232,179,106,.55);border-radius:12px;padding:20px 22px;color:#cdbfaf;font-size:15px;margin:10px 0 60px}
+.dis b{display:block;color:var(--am);font-weight:600;margin-bottom:4px}
+footer{border-top:1px solid var(--ln);padding:24px 0 40px;font-size:13px;color:var(--mu)}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.by{display:flex;align-items:center;gap:16px;padding-top:30px;font:600 13px var(--mo);letter-spacing:.34em;text-transform:uppercase;color:var(--am)}
+.by:before,.by:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--am))}.by:after{transform:scaleX(-1)}
+h1.mt{font:300 clamp(36px,8vw,82px)/1.02 var(--se);letter-spacing:.03em;text-transform:uppercase;text-align:center;margin:22px auto 10px;max-width:none}
+.ms{text-align:center;font:500 11px var(--mo);letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.lk{background:none;border:0;cursor:pointer;color:var(--am);font:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:underline;text-underline-offset:4px}
+.deck{display:grid;gap:14px;margin:28px 0 70px}
+@media(min-width:900px){.deck{grid-template-columns:1fr 1fr}.ct{grid-row:span 2}.g2{grid-column:1/-1}}
+.pn{position:relative;background:linear-gradient(#18130f,#0e0a08);border:1px solid #2e231b;border-radius:16px;padding:20px 18px 18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 24px 50px rgba(0,0,0,.45)}
+.pn:before,.pn:after{content:"";position:absolute;top:8px;width:5px;height:5px;border-radius:50%;background:#3a2d24;box-shadow:inset 0 1px 1px #000}.pn:before{left:9px}.pn:after{right:9px}
+.lbl{font:600 10px var(--mo);letter-spacing:.2em;text-transform:uppercase;color:var(--mu);margin:2px 0 14px}
+#gl{display:block;width:100%;max-width:340px;aspect-ratio:1;margin:0 auto;cursor:crosshair;transition:opacity .4s}
+.ro{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.ro div{background:#080504;border:1px solid #251c16;border-radius:8px;padding:8px 12px;box-shadow:inset 0 2px 8px #000}
+.ro small{display:block;font:500 9px var(--mo);letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ro b{font:600 15px var(--mo);color:var(--ok);text-shadow:0 0 8px rgba(111,227,160,.5)}
+.sws{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:26px}
+.sw{background:none;border:0;cursor:pointer;display:grid;justify-items:center;gap:9px;font:600 9.5px var(--mo);letter-spacing:.08em;color:var(--mu);-webkit-tap-highlight-color:transparent}
+.sw i{width:9px;height:9px;border-radius:50%;background:#3a2a22;transition:.2s}
+.sw[aria-pressed=true] i{background:var(--ok);box-shadow:0 0 12px var(--ok)}
+.sw[aria-pressed=true]{color:var(--ink)}
+.sw b{width:36px;height:70px;border-radius:9px;background:#070403;border:1px solid #34271f;position:relative;box-shadow:inset 0 5px 12px #000}
+.sw b:after{content:"";position:absolute;left:10px;top:34px;width:14px;height:30px;border-radius:7px;background:linear-gradient(90deg,#7b6f65,#e5dacd 48%,#7b6f65);box-shadow:0 3px 6px rgba(0,0,0,.6);transition:top .14s cubic-bezier(.3,1.6,.5,1)}
+.sw[aria-pressed=true] b:after{top:4px}
+.bts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:26px}
+.bt{padding:16px 10px;border-radius:11px;border:1px solid #4d3427;background:linear-gradient(#2e2018,#18100c);cursor:pointer;font:600 12px var(--mo);letter-spacing:.14em;text-transform:uppercase;box-shadow:0 5px 0 #070403,0 9px 16px rgba(0,0,0,.5);transition:transform .07s,box-shadow .07s;-webkit-tap-highlight-color:transparent}
+.bt:active{transform:translateY(4px);box-shadow:0 1px 0 #070403}
+.bt.r{background:linear-gradient(#e0623a,#a93a18);border-color:#f08a62;color:#fff}
+.bt.a{background:linear-gradient(#f7b46a,#c97c2e);border-color:#ffd096;color:#1c0e04}
+.rg{display:grid;grid-template-columns:60px 1fr;align-items:center;gap:12px;margin:14px 0;font:600 10px var(--mo);letter-spacing:.14em;color:var(--mu)}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:8px;border-radius:5px;background:#070403;box-shadow:inset 0 1px 4px #000;outline:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f5e9da,#8d8177);border:2px solid #2a1f18;cursor:pointer}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#cfc3b6;border:2px solid #2a1f18;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--am);outline-offset:3px}
+#log{font:400 12px/1.75 var(--mo);color:#b9ad9f;min-height:150px}#log div:first-child{color:var(--ok)}
+.al .pn{animation:al .5s 4 alternate}
+@keyframes al{to{border-color:var(--ru);box-shadow:0 0 30px rgba(200,83,42,.5)}}
+.bh{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:8px}
+.bh p{color:var(--mu);font-size:14.5px;max-width:540px}
+.bk{padding:14px 0;border-top:1px solid var(--ln);display:grid;gap:7px;font:500 11px var(--mo);color:var(--mu)}
+.bk>div:first-child{display:flex;justify-content:space-between;color:var(--ink);font-weight:600;font-size:12px}
+.bk .x{color:var(--am)}
+.br{height:9px;background:#070403;border-radius:5px;box-shadow:inset 0 1px 3px #000;overflow:hidden}
+.br i{display:block;height:100%;width:0;border-radius:5px;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.br.a i{background:#6d5b4e}.br.h i{background:linear-gradient(90deg,var(--ru),var(--am))}
+.ix{display:flex;align-items:baseline;gap:14px;border-top:1px solid var(--ln);padding-top:18px;font:500 11px var(--mo);letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.ix b{font:300 clamp(40px,8vw,72px)/1 var(--se);color:var(--am);letter-spacing:-.03em}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="rib">Honest Technologies is real. The Mars Space Control room is a just-for-fun simulation.</div>
+<nav><div class="w">
+<a class="lg" href="#home"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c8532a"/><path d="M9 8v16M23 8v16M9 16h14" stroke="#0b0e12" stroke-width="3"/></svg>Honest Technologies</a>
+<div class="nv"><a href="#home" data-p="home">Home</a><a href="#mars" data-p="mars">Mars Space Control</a></div>
+</div></nav>
+
+<main>
+<section class="pg" id="home">
+<div class="hero"><div class="w">
+<h1>Code that tells the truth.</h1>
+<p class="lede">Honest Technologies is real. It was created in 2011 to write professional, high-yield code: fast where it counts, plain where it doesn’t, and measured in the open.</p>
+<div class="cta"><a class="b1" href="#mars">Enter Mars Space Control</a><a class="b2" href="#bench">Run the benchmark</a></div>
+</div></div>
+<div class="w">
+<div class="sec">
+<h2>Fifteen years of writing less, and getting more from it.</h2>
+<div class="pr"><h3>Measured, not marketed</h3><p>Every claim ships with a test you can run yourself. There is one on this site, and it runs on your own device.</p></div>
+<div class="pr"><h3>High-yield by default</h3><p>Yield is useful work divided by wasted motion. We write the version that does the same job in a fraction of the time and memory.</p></div>
+<div class="pr"><h3>Plainly written</h3><p>Code a stranger can read at two in the morning and still trust. No cleverness without a reason.</p></div>
+</div>
+<div class="sig"><q>Built carefully, kept honest.</q><p>Design and code by Heet<br>Honest Technologies, since 2011</p></div>
+<div class="dis"><b>Disclaimer</b>Honest Technologies is real and was created in 2011. The Mars Space Control room is an interactive simulation made just for fun. It is not real mission software and is not connected to NASA or any space agency. The benchmark is live and measures your own device.</div>
+</div>
+</section>
+
+<section class="pg" id="mars"><div class="w">
+<div class="by">Done by Heet</div>
+<h1 class="mt">Mars Space Control</h1>
+<p class="ms">Honest Technologies operations deck. A just-for-fun simulation. Sound starts on your first tap. <button class="lk" id="mu">Sound: on</button></p>
+<div class="deck">
+<div class="pn"><div class="lbl">Orbital view: tap the planet to lock a target</div><canvas id="gl" width="300" height="300" aria-label="Rotating Mars"></canvas>
+<div class="ro"><div><small>Day</small><b id="r1">—</b></div><div><small>Clock</small><b id="r2">—</b></div><div><small>Power</small><b id="r3">OFF</b></div><div><small>Link</small><b id="r4">—</b></div></div></div>
+<div class="pn ct"><div class="lbl">Systems: flip the switches</div><div class="sws" id="sws"></div>
+<div class="lbl">Commands</div><div class="bts" id="bts"><button class="bt r" data-k="LAUNCH">Launch</button><button class="bt" data-k="PING">Ping</button><button class="bt a" data-k="SCAN">Scan</button><button class="bt" data-k="ALARM">Alarm</button></div>
+<div class="lbl">Dials</div><label class="rg">SPIN<input id="sp" type="range" min="0" max="3" step=".1" value="1"></label><label class="rg">GAIN<input id="gn" type="range" min="0" max="1" step=".05" value=".6"></label></div>
+<div class="pn"><div class="lbl">Flight log</div><div id="log"><div>[--:--:--] Standing by. Flip PWR to begin.</div></div></div>
+<div class="pn g2" id="bench"><div class="bh"><div><div class="lbl">Honest Technologies benchmark</div><p>Runs live on your device. “Reference” is textbook code, “Honest” is how we would write it. Same answer, less waiting.</p></div><button class="bt r" id="go">Run benchmark</button></div><div id="bk"></div><div class="ix">Yield index <b id="ix">—</b></div></div>
+</div>
+</div></section>
+</main>
+<footer><div class="w"><span>© 2011–2026 Honest Technologies</span><span>Done by Heet</span></div></footer>
+
+<script>
+const $=s=>document.querySelector(s),pad=n=>String(n).padStart(2,'0');
+let ac,mv=.6,mute=0,run=0,act=0,spin=1,tg=null,sc=0,busy=0,bz=0;const sats=[],S={};
+/* sound */
+const AU=()=>{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state=='suspended')ac.resume();return ac};
+function tn(f,d,t,v,s,f2){if(mute)return;const c=AU(),o=c.createOscillator(),g=c.createGain(),n=c.currentTime+(s||0);o.type=t||'square';o.frequency.setValueAtTime(f,n);if(f2)o.frequency.exponentialRampToValueAtTime(f2,n+d);g.gain.setValueAtTime((v||.1)*mv+.0001,n);g.gain.exponentialRampToValueAtTime(.0001,n+d);o.connect(g);g.connect(c.destination);o.start(n);o.stop(n+d+.02)}
+function ck(){if(mute)return;const c=AU(),L=c.sampleRate*.05|0,b=c.createBuffer(1,L,c.sampleRate),d=b.getChannelData(0);for(let i=0;i<L;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/L,3);const s=c.createBufferSource(),g=c.createGain();g.gain.value=.6*mv;s.buffer=b;s.connect(g);g.connect(c.destination);s.start();tn(150,.08,'triangle',.3)}
+const SN={sw:ck,bt:()=>{tn(880,.07,'square',.08);tn(1320,.06,'square',.06,.06)},er:()=>{tn(190,.2,'sawtooth',.14);tn(150,.28,'sawtooth',.14,.2)},cd:()=>tn(660,.14,'sine',.25),lf:()=>tn(60,2.4,'sawtooth',.16,0,1100),ok:()=>[523,659,784,1046].forEach((f,i)=>tn(f,.3,'triangle',.14,i*.09)),al:()=>{for(let i=0;i<6;i++)tn(i%2?520:760,.25,'square',.09,i*.26)}};
+const lg=m=>{const d=document.createElement('div'),t=new Date(),L=$('#log');d.textContent='['+pad(t.getHours())+':'+pad(t.getMinutes())+':'+pad(t.getSeconds())+'] '+m;L.prepend(d);while(L.children.length>7)L.lastChild.remove()};
+/* switches */
+const SW=[['PWR','Power','Main power online'],['COM','Comms','Deep-space link open'],['SHD','Shield','Radiation shield up'],['THR','Thrust','Thrusters warm'],['ARM','Arm','Launch circuit ARMED']];
+$('#sws').innerHTML=SW.map(s=>`<button class="sw" data-k="${s[0]}" aria-pressed="false" aria-label="${s[1]}"><i></i><b></b>${s[1]}</button>`).join('');
+$('#sws').onclick=e=>{const b=e.target.closest('.sw');if(!b)return;const k=b.dataset.k,v=!S[k],s=SW.find(x=>x[0]==k);S[k]=v;b.setAttribute('aria-pressed',v);SN.sw();if(k=='PWR')$('#gl').style.opacity=v?1:.2;lg(v?s[2]:s[1]+' off')};
+/* buttons */
+$('#bts').onclick=e=>{const b=e.target.closest('.bt');if(!b)return;const k=b.dataset.k;
+if(k=='ALARM'){SN.al();document.body.classList.add('al');setTimeout(()=>document.body.classList.remove('al'),2400);return lg('MASTER ALARM, all stations')}
+if(!S.PWR){SN.er();return lg('No power. Flip PWR first')}
+if(k=='PING'){if(!S.COM){SN.er();return lg('Comms switch is off')}tn(1400,.35,'sine',.15,0,500);return lg('Ping acknowledged, round trip '+(12+Math.random()*6|0)+' min')}
+if(k=='SCAN'){SN.bt();sc=performance.now();tn(300,3,'sine',.08,0,900);lg('Surface scan running');return setTimeout(()=>{lg('Scan complete, '+(2+Math.random()*5|0)+' anomalies');SN.ok()},3000)}
+if(!S.ARM){SN.er();return lg('LAUNCH INHIBITED. Flip ARM')}if(busy)return;busy=1;let n=3;lg('T-3');SN.cd();
+const iv=setInterval(()=>{n--;if(n){lg('T-'+n);SN.cd()}else{clearInterval(iv);SN.lf();sats.push(Math.random()*6.28);lg('LIFTOFF. Satellite '+sats.length+' in orbit');busy=0}},900)};
+$('#sp').oninput=e=>spin=+e.target.value;
+$('#gn').oninput=e=>{mv=+e.target.value;tn(440,.06,'sine',.2)};
+$('#mu').onclick=()=>{mute=!mute;$('#mu').textContent='Sound: '+(mute?'off':'on');if(!mute)SN.bt()};
+setInterval(()=>{const t=new Date(),n=Object.values(S).filter(Boolean).length;$('#r1').textContent=Math.floor((t-new Date(2011,0,1))/864e5).toLocaleString('en-US');$('#r2').textContent=pad(t.getHours())+':'+pad(t.getMinutes())+':'+pad(t.getSeconds());$('#r3').textContent=S.PWR?(38+n*9+Math.random()*3|0)+'%':'OFF';$('#r4').textContent=S.PWR&&S.COM?(88+Math.random()*9|0)+'%':'—'},1000);
+/* Mars globe */
+const cv=$('#gl'),cx=cv.getContext('2d'),N=300,R=N/2-30,TW=256,TH=128,tex=new Uint8ClampedArray(TW*TH*3);
+const hs=(x,y)=>{const n=Math.sin(x*127.1+y*311.7)*43758.5453;return n-Math.floor(n)},sm=t=>t*t*(3-2*t);
+function nz(x,y,P,o){const i=Math.floor(x),j=Math.floor(y),u=sm(x-i),v=sm(y-j),a=i%P,b=(i+1)%P,k=j+o*57;return(hs(a,k)*(1-u)+hs(b,k)*u)*(1-v)+(hs(a,k+1)*(1-u)+hs(b,k+1)*u)*v}
+for(let y=0;y<TH;y++){const la=(y/TH-.5)*Math.PI;for(let x=0;x<TW;x++){let n=0,a=.5;for(let o=0;o<5;o++){const P=4<<o;n+=a*nz(x/TW*P,y/TH*P/2,P,o);a/=2}
+const k=Math.min(1,Math.max(0,(n-.28)*2.3)),q=Math.min(1,Math.max(0,(Math.abs(la)-1.18)*8)),i=(y*TW+x)*3;
+tex[i]=(58+k*170)*(1-q)+238*q;tex[i+1]=(26+k*108)*(1-q)+232*q;tex[i+2]=(20+k*72)*(1-q)+228*q}}
+const M=new Float32Array(N*N*4),ct=Math.cos(.43),st=Math.sin(.43);
+for(let py=0;py<N;py++)for(let px=0;px<N;px++){const x=(px-N/2)/R,y=(py-N/2)/R,d=x*x+y*y,m=(py*N+px)*4;if(d>1){M[m+2]=-1;continue}
+const z=Math.sqrt(1-d),Y=Math.max(-1,Math.min(1,-y*ct+z*st)),Z=z*ct+y*st;
+M[m]=Math.atan2(x,Z);M[m+1]=Math.round((Math.asin(Y)/Math.PI+.5)*(TH-1));M[m+2]=Math.max(.1,-.55*x-.5*y+.66*z)*1.15;M[m+3]=Math.pow(1-z,3)}
+const im=cx.createImageData(N,N),D=im.data,TAU=6.2832;
+const rotOf=t=>t*1e-4*spin*(S.THR?2:1);
+function draw(t){const rot=rotOf(t);
+for(let i=0;i<N*N*4;i+=4){if(M[i+2]<0){D[i+3]=0;continue}let u=((M[i]+rot)/TAU)%1;if(u<0)u+=1;const c=(M[i+1]*TW+(u*TW|0))*3,s=M[i+2],r=M[i+3]*140;D[i]=tex[c]*s+r;D[i+1]=tex[c+1]*s+r*.55;D[i+2]=tex[c+2]*s+r*.35;D[i+3]=255}
+cx.putImageData(im,0,0);cx.lineWidth=1;cx.strokeStyle='rgba(232,179,106,.35)';cx.beginPath();cx.arc(N/2,N/2,R+6,0,TAU);cx.stroke();
+if(S.SHD){cx.strokeStyle='rgba(120,200,255,.6)';cx.lineWidth=2;cx.beginPath();cx.arc(N/2,N/2,R+14,0,TAU);cx.stroke()}
+sats.forEach((a0,k)=>{const a=a0+t*6e-4*(1+k*.3),rr=R+22+k*7,x=N/2+rr*Math.cos(a),y=N/2+rr*Math.sin(a)*.4;if(Math.sin(a)<0&&Math.abs(x-N/2)<R)return;cx.fillStyle='#6fe3a0';cx.fillRect(x-2,y-2,4,4)});
+if(sc){const e=(t-sc)/1000;if(e>3)sc=0;else{const a=e*4.2;cx.strokeStyle='rgba(111,227,160,.85)';cx.lineWidth=2;cx.beginPath();cx.moveTo(N/2,N/2);cx.lineTo(N/2+R*Math.cos(a),N/2+R*Math.sin(a));cx.stroke()}}
+if(tg){cx.strokeStyle='#e8b36a';cx.lineWidth=1.5;cx.beginPath();cx.arc(tg[0],tg[1],11,0,TAU);cx.moveTo(tg[0]-18,tg[1]);cx.lineTo(tg[0]+18,tg[1]);cx.moveTo(tg[0],tg[1]-18);cx.lineTo(tg[0],tg[1]+18);cx.stroke()}}
+function loop(t){if(!run){act=0;return}draw(t);requestAnimationFrame(loop)}
+cv.onpointerdown=e=>{const r=cv.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*N,y=(e.clientY-r.top)/r.height*N;if(Math.hypot(x-N/2,y-N/2)>R)return;tg=[x,y];SN.bt();
+const m=((y|0)*N+(x|0))*4;let lo=(M[m]+rotOf(performance.now()))*57.2958%360;if(lo<0)lo+=360;lg('Target locked. Lat '+((M[m+1]/(TH-1)-.5)*180).toFixed(1)+'°, lon '+lo.toFixed(1)+'°E')};
+/* honest benchmark: real code, timed on your own device */
+let sd=7;const rn=()=>(sd=sd*16807%2147483647)/2147483647;
+const A1=Array.from({length:5000},()=>rn()*1e4),K=110,MA=Array.from({length:K},()=>Array.from({length:K},rn)),MB=Array.from({length:K},()=>Array.from({length:K},rn)),FA=Float64Array.from(MA.flat()),FB=new Float64Array(K*K);
+for(let i=0;i<K;i++)for(let j=0;j<K;j++)FB[j*K+i]=MB[i][j];
+const WD=Array.from({length:20000},()=>'w'+(rn()*1500|0));
+const BK=[
+['Primes below 300,000',()=>{let c=0;for(let i=2;i<3e5;i++){let p=1;for(let j=2;j*j<=i;j++)if(i%j==0){p=0;break}c+=p}return c},()=>{const n=3e5,s=new Uint8Array(n);let c=0;for(let i=2;i<n;i++)if(!s[i]){c++;for(let j=i*i;j<n;j+=i)s[j]=1}return c}],
+['Sort 5,000 numbers',()=>{const a=A1.slice();for(let i=1;i<a.length;i++){const v=a[i];let j=i-1;while(j>=0&&a[j]>v){a[j+1]=a[j];j--}a[j+1]=v}return a[2500]},()=>Float64Array.from(A1).sort()[2500]],
+['Multiply two 110×110 matrices',()=>{const C=[];for(let i=0;i<K;i++){const r=[];for(let j=0;j<K;j++){let s=0;for(let k=0;k<K;k++)s+=MA[i][k]*MB[k][j];r.push(s)}C.push(r)}return C[55][55]},()=>{const C=new Float64Array(K*K);for(let i=0;i<K;i++)for(let j=0;j<K;j++){let s=0;for(let k=0;k<K;k++)s+=FA[i*K+k]*FB[j*K+k];C[i*K+j]=s}return C[55*K+55]}],
+['Count 20,000 words',()=>{const k=[],v=[];for(const w of WD){const i=k.indexOf(w);i<0?(k.push(w),v.push(1)):v[i]++}return k.length*1e3+Math.max(...v)},()=>{const m=new Map();for(const w of WD)m.set(w,(m.get(w)||0)+1);return m.size*1e3+Math.max(...m.values())}]];
+const tm=(f,min)=>{let n=0,r,e;const t=performance.now();do{r=f();n++;e=performance.now()-t}while(e<min);return[e/n,r]},sl=ms=>new Promise(r=>setTimeout(r,ms));
+$('#bk').innerHTML=BK.map((b,i)=>`<div class="bk"><div><span>${b[0]}</span><span class="x" id="x${i}"></span></div><div class="br a"><i id="a${i}"></i></div><div class="br h"><i id="h${i}"></i></div><div id="t${i}">Waiting to run</div></div>`).join('');
+$('#go').onclick=async()=>{if(bz)return;bz=1;SN.bt();lg('Benchmark started on this device');$('#ix').textContent='…';let g=0;
+for(let i=0;i<BK.length;i++){$('#a'+i).style.width=$('#h'+i).style.width='0';$('#t'+i).textContent='Running…';$('#x'+i).textContent='';tn(300+i*120,.1,'square',.07);await sl(80);
+const[ta,ra]=tm(BK[i][1],40);await sl(20);const[th,rh]=tm(BK[i][2],40),sp=ta/th,ok=Math.abs(ra-rh)<1e-6;
+$('#a'+i).style.width='100%';$('#h'+i).style.width=Math.max(1.5,th/ta*100)+'%';$('#x'+i).textContent='×'+(sp>=100?sp.toFixed(0):sp.toFixed(1));
+$('#t'+i).textContent='Reference '+ta.toFixed(2)+' ms. Honest '+th.toFixed(2)+' ms. '+(ok?'Results match.':'Results differ.');
+g+=Math.log(sp);tn(520+i*160,.18,'triangle',.14);await sl(350)}
+const ix=Math.exp(g/BK.length);$('#ix').textContent='×'+ix.toFixed(1);SN.ok();lg('Benchmark complete. Yield index ×'+ix.toFixed(1));bz=0};
+/* routing */
+$('#yr')&&0;
+function route(){const r=location.hash.slice(1)||'home',m=r=='mars'||r=='bench';$('#home').classList.toggle('on',!m);$('#mars').classList.toggle('on',m);
+document.querySelectorAll('.nv a').forEach(a=>a.classList.toggle('on',a.dataset.p==(m?'mars':'home')));run=m;if(m&&!act){act=1;requestAnimationFrame(loop)}
+r=='bench'?$('#bench').scrollIntoView({behavior:'smooth'}):scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
